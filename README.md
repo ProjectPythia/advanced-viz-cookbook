@@ -12,7 +12,7 @@ This Project Pythia Cookbook covers advanced visualization techniques building u
 
 The possibilities of data visualization in Python are almost endless. Already using `matplotlib` the workhorse behind many visualization packages, the user has a lot of customization options available to them. `cartopy`, `metpy`, `seaborn`, `geocat-viz`, and `datashader` are all also great packages that can offer unique additions to your Python visualization toolbox.
 
-This cookbook will house various visualization workflow examples that use different visualization packages, highlight the differences in functionality between the packages, any noteable syntax distinctions, and demonstrate combining tools to achieve a specific outcome.
+This cookbook will house various visualization workflow examples that use different visualization packages, highlight the differences in functionality between the packages, any notable syntax distinctions, and demonstrate combining tools to achieve a specific outcome.
 
 ## Authors
 
@@ -42,6 +42,18 @@ We also demonstrate the use of spaghetti plots for hurricane applications using 
 
 Animated plots are great tools for science communication and outreach. We will demonstrate how to make your plots come to life. In this book, we use "animated plots" to refer to stable animations, such as the creation of GIFs or videos.
 
+## Related Project Pythia Resources
+
+If you are new to the core plotting and analysis libraries used in this cookbook, start with the [Project Pythia Foundations](https://foundations.projectpythia.org/) chapters on [Matplotlib](https://foundations.projectpythia.org/core/matplotlib/), [Cartopy](https://foundations.projectpythia.org/core/cartopy/), and [Xarray](https://foundations.projectpythia.org/core/xarray/).
+
+For additional visualization and domain-specific examples across the [Project Pythia Cookbook Gallery](https://cookbooks.projectpythia.org/), see:
+
+- [Unstructured Grid Visualization Cookbook](https://projectpythia.org/unstructured-grid-viz-cookbook/)
+- [MetPy Cookbook](https://projectpythia.org/metpy-cookbook/)
+- [VAPOR Python Cookbook](https://projectpythia.org/vapor-python-cookbook/)
+- [NA-CORDEX Visualization Cookbook](https://projectpythia.org/na-cordex-viz-cookbook/)
+- [ERA5 Interactive Cookbook](https://projectpythia.org/ERA5_interactive-cookbook/)
+
 ## Running the Notebooks
 
 You can either run the notebook using [Binder](https://binder.projectpythia.org/) or on your local machine.
@@ -65,7 +77,7 @@ Jupyter](https://foundations.projectpythia.org/foundations/getting-started-jupyt
 
 ### Running on Your Own Machine
 
-If you are interested in running this material locally on your com
+If you are interested in running this material locally on your computer:
 
 1. Clone the `https://github.com/ProjectPythia/advanced-viz-cookbook` repository:
 
